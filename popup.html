@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>VidQR</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <span class="logo">VidQR</span>
+    <span class="subtitle">Links Found in Video</span>
+  </header>
+
+  <main id="content">
+    <div id="empty-state" class="empty-state" hidden>
+      Watching for QR codes... Play a video and we'll catch the links for you.
+    </div>
+
+    <section id="latest-card" class="latest-card" hidden>
+      <div class="latest-card-label">Latest</div>
+      <a id="latest-url" class="latest-url" target="_blank" rel="noopener"></a>
+      <div id="latest-page-title" class="latest-page-title"></div>
+      <div id="latest-timestamp" class="latest-timestamp"></div>
+      <div class="latest-actions">
+        <button id="open-link-btn" class="btn btn-primary">Open Link</button>
+        <button id="jump-btn" class="btn btn-secondary" hidden>Jump to Timestamp</button>
+      </div>
+    </section>
+
+    <ul id="history-list" class="history-list"></ul>
+  </main>
+
+  <footer class="footer">
+    <button id="clear-history-btn" class="btn btn-link">Clear History</button>
+    <span class="privacy-note">Privacy: All processing happens in your browser.</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
